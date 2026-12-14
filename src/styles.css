@@ -144,7 +144,7 @@ body {
   border-radius: 12px;
   padding: 35px 30px;
 }.featured-article-card {
-  text-align: center;
+  text-align: left;
 }
 
 /* 2. Navigation Hub Section */
@@ -882,7 +882,7 @@ body {
   border-radius: 12px;
   padding: 35px 30px;
 }.featured-article-card {
-  text-align: center;
+  text-align: left;
 }
 
 /* 2. Navigation Hub Section */
