@@ -185,9 +185,9 @@ const internalHref = (path, fallback) => {
             {featuredPost.data.title}
           </h3>
 
-          <div class="article-body">
-            <FeaturedContent />
-          </div>
+        <p class="article-body">
+  	  {featuredPost.body.split(/\\\r?\n\\\r?\n/)[0]}
+	</p>
 
           <a
             class="hero-btn"
